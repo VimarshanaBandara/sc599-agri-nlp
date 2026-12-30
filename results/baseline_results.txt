@@ -1,0 +1,23 @@
+SC599 Baseline — TF-IDF + Logistic Regression
+================================================
+Accuracy          : 0.8659 (86.6%)
+Precision (macro) : 0.8796
+Recall (macro)    : 0.8357
+F1 (macro)        : 0.8244
+Inference latency : 0.059 ms/query
+Model size        : 0.32 MB
+
+               precision    recall  f1-score   support
+
+ crop_disease       0.83      1.00      0.91        25
+   fertilizer       1.00      0.33      0.50        15
+general_other       0.67      1.00      0.80         6
+   harvesting       1.00      1.00      1.00        30
+   irrigation       0.81      0.88      0.85        50
+ pest_control       1.00      0.72      0.84        18
+planting_time       0.84      0.91      0.88        35
+
+     accuracy                           0.87       179
+    macro avg       0.88      0.84      0.82       179
+ weighted avg       0.88      0.87      0.86       179
+
