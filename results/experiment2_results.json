@@ -1,0 +1,38 @@
+{
+  "distilbert-base-multilingual-cased": {
+    "accuracy": 0.26256983240223464,
+    "precision": 0.3461170793103566,
+    "recall": 0.4089795918367347,
+    "f1": 0.3003526603068937,
+    "latency_ms": 0.7320502616839702,
+    "size_mb": 516.2431907653809,
+    "train_time_s": 262.3194468021393
+  },
+  "bert-base-multilingual-cased": {
+    "accuracy": 0.29608938547486036,
+    "precision": 0.3338700577820107,
+    "recall": 0.4248526077097506,
+    "f1": 0.33329626253292793,
+    "latency_ms": 1.001086314963229,
+    "size_mb": 678.4775657653809,
+    "train_time_s": 269.81020498275757
+  },
+  "xlm-roberta-base": {
+    "accuracy": 0.9329608938547486,
+    "precision": 0.9491634491634492,
+    "recall": 0.9045351473922902,
+    "f1": 0.9162730299805834,
+    "latency_ms": 1.4923790979651765,
+    "size_mb": 1060.6728782653809,
+    "train_time_s": 938.8544418811798
+  },
+  "baseline": {
+    "accuracy": 0.8659,
+    "precision": 0.8796,
+    "recall": 0.8357,
+    "f1": 0.8244,
+    "latency_ms": 0.131,
+    "size_mb": 0.32,
+    "train_time_s": 5.07
+  }
+}

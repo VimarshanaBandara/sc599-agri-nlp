@@ -4,7 +4,7 @@ Accuracy          : 0.8659 (86.6%)
 Precision (macro) : 0.8796
 Recall (macro)    : 0.8357
 F1 (macro)        : 0.8244
-Inference latency : 0.059 ms/query
+Inference latency : 0.131 ms/query
 Model size        : 0.32 MB
 
                precision    recall  f1-score   support

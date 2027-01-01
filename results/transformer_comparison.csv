@@ -1,0 +1,5 @@
+model,Acc%,Prec%,Rec%,F1%,train_time_s,Latency(ms),Size(MB)
+TF-IDF + LogReg (baseline),86.6,88.0,83.6,82.4,5.07,0.13,0.3
+distilbert-base-multilingual-cased,26.3,34.6,40.9,30.0,262.3194468021393,0.73,516.2
+bert-base-multilingual-cased,29.6,33.4,42.5,33.3,269.81020498275757,1.0,678.5
+xlm-roberta-base,93.3,94.9,90.5,91.6,938.8544418811798,1.49,1060.7
