@@ -1,0 +1,5 @@
+model,acc_fp32,f1,size_fp32,acc_int8,size_int8
+XLM-R,94.4,92.4,1061,82.7,816
+MiniLM,91.6,90.2,449,91.6,388
+SinBERT-large,90.5,87.0,481,91.1,236
+SinBERT-small,86.6,83.7,254,82.7,131
