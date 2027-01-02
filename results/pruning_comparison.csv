@@ -1,0 +1,5 @@
+variant,acc,size_mb,vocab
+SinBERT-large fp32,92.2,481,52000
+SinBERT-large INT8,91.1,236,52000
+Pruned fp32,92.2,329,354
+Pruned + INT8 ⭐,92.2,85,354
