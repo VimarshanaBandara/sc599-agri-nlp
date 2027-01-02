@@ -1,0 +1,5 @@
+model,acc,f1,size_mb,latency_ms
+XLM-R fp32 (Exp2),93.3,91.6,1061,104.0
+XLM-R INT8 (Exp3),82.7,81.6,816,41.0
+MiniLM fp32,91.6,90.2,449,38.0
+MiniLM INT8,91.6,90.2,388,25.1
