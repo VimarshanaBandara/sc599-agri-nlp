@@ -1,0 +1,5 @@
+variant,acc,size_mb,vocab
+XLM-R fp32 (full vocab),94.4,1061,250002
+XLM-R INT8 (full vocab),82.7,816,250002
+XLM-R pruned fp32,94.4,330,498
+XLM-R pruned + INT8 ⭐,85.5,85,498
